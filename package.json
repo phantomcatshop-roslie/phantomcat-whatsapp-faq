@@ -1,0 +1,13 @@
+{
+  "name": "phantomcat-whatsapp-faq",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.34.3",
+    "express": "^4.21.2"
+  }
+}
